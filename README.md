@@ -56,9 +56,7 @@ I’m passionate about software engineering, algorithms, and AI‑driven applica
 <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="42" height="42" alt="AWS" /></a>
 <div align="center">  
 </p>
-<a href="https://github.com/anuraghazra/github-readme-stats">
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvbam&layout=compact&langs_count=10&theme=dark&hide_border=true&bg_color=00000000&hide=jupyter%20notebook,asp.net)
 
 </a>
 </div>
